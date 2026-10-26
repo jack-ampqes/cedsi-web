@@ -66,11 +66,11 @@ export function Footer() {
 
             <div className="flex flex-col gap-2 text-sm">
               <a
-                href="tel:+12564619993"
+                href="tel:+12565087101"
                 className="flex w-fit items-center gap-2 text-muted-foreground transition-colors hover:text-foreground"
               >
                 <Phone className="size-4" aria-hidden="true" />
-                256-461-9993
+                256-508-7101
               </a>
               <a
                 href="mailto:sales@cedsi.com"

@@ -146,11 +146,11 @@ export function Contact() {
               <div className="space-y-2">
                 <p className="text-sm font-semibold text-foreground">Contact</p>
                 <a
-                  href="tel:+12564619993"
+                  href="tel:+12565087101"
                   className="flex w-fit items-center gap-2 text-muted-foreground transition-colors hover:text-foreground"
                 >
                   <Phone className="size-4 text-primary" aria-hidden="true" />
-                  256-461-9993
+                  256-508-7101
                 </a>
                 <a
                   href="mailto:sales@cedsi.com"

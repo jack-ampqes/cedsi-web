@@ -114,12 +114,12 @@ export function About() {
               About CEDSI
             </span>
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 text-balance">
-              Engineering Excellence Since 1990
+              Engineering Excellence Since 1994
             </h2>
             <div className="space-y-4 text-muted-foreground">
               <p className="leading-relaxed">
                 Controls and Electrical Design Services, Inc. (CEDSI) has been a
-                trusted partner for industrial clients since 1990. Our team of
+                trusted partner for industrial clients since 1994. Our team of
                 experienced engineers delivers innovative solutions for complex
                 electrical and automation challenges.
               </p>
